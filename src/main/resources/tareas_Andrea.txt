@@ -1,0 +1,2 @@
+2 | Bañarse | Todos los dias  | 06/12/2025 | ALTA | 24:00 | 01:00
+3 | Estudiar | Estudiar para examen final | 07/12/2025 | ALTA | 24:00 | 10:00
